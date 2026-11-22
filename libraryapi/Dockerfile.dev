@@ -1,0 +1,12 @@
+FROM maven:3.9.9-eclipse-temurin-21-alpine
+WORKDIR /app
+
+# Baixa as dependências primeiro para aproveitar o cache
+COPY pom.xml .
+RUN mvn dependency:go-offline -B
+
+COPY src ./src
+
+EXPOSE 8080
+# Roda via plugin do Spring Boot para monitorar alterações na pasta target/classes
+CMD ["mvn", "spring-boot:run"]
