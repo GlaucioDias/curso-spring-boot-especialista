@@ -4,3 +4,8 @@ docker run --name librarydb -p 5432:5432 -e POSTGRES_PASSWORD=postgres -e POSTGR
 # Rodar container PGAdmin4 versão 8.9
 docker run --name pgadmin4 -p 15432:80 -e PGADMIN_DEFAULT_EMAIL=admin@admin.com -e PGADMIN_DEFAULT_PASSWORD=admin --network library-network dpage/pgadmin4:8.9
 
+
+Como fica seu fluxo de trabalho agora utilizando docker compose
+
+• Quer debugar passo a passo no IntelliJ? Rode "docker compose up -d librarydb pgadmin4" no terminal e aperte o Play (ou Debug) no IntelliJ. Ele usará o perfil local automaticamente.
+• Quer rodar tudo no Docker com Hot Reload? Rode "docker compose watch" no terminal. O contêiner assumirá o perfil docker automaticamente.
