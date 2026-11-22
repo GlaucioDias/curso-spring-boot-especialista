@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: Arquitetura Spring
+  jpa:
+    sow-sql: true
+  main:
+    lazy-initialization: true
+
+app:
+  montadora:
+    motor-padrao: 130
+  config:
+    variavel: Valor da variavel X
+    valor1: 100
+    valor2: 200
