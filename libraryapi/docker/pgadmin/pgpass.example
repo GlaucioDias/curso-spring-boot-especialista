@@ -1,0 +1,5 @@
+# Renomeie ou copie este arquivo para "pgpass" (sem .example) antes de subir o Docker:
+# cp docker/pgadmin/pgpass.example docker/pgadmin/pgpass && chmod 600 docker/pgadmin/pgpass
+# Formato: host:porta:banco:usuario:senha
+
+librarydb:5432:*:usuario:senha

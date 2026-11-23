@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "server name",
+      "Group": "Servers",
+      "Host": "db host",
+      "Port": db port,
+      "MaintenanceDB": "database name",
+      "Username": "user",
+      "SSLMode": "prefer",
+      "PassFile": "/var/lib/pgadmin/pgpass"
+    }
+  }
+}

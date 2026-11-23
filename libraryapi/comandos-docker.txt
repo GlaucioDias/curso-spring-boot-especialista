@@ -9,3 +9,9 @@ Como fica seu fluxo de trabalho agora utilizando docker compose
 
 • Quer debugar passo a passo no IntelliJ? Rode "docker compose up -d librarydb pgadmin4" no terminal e aperte o Play (ou Debug) no IntelliJ. Ele usará o perfil local automaticamente.
 • Quer rodar tudo no Docker com Hot Reload? Rode "docker compose watch" no terminal. O contêiner assumirá o perfil docker automaticamente.
+
+# Derruba os contêineres e apaga os volumes antigos (-v)
+docker compose down -v
+
+# Sobe novamente aplicando o init.sql
+docker compose up -d
