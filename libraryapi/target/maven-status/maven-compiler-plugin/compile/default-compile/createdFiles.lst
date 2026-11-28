@@ -1,1 +1,4 @@
+io/github/cursodsousa/libraryapi/model/Livro.class
+io/github/cursodsousa/libraryapi/model/Autor.class
+io/github/cursodsousa/libraryapi/config/DatabaseConfiguration.class
 io/github/cursodsousa/libraryapi/Application.class
