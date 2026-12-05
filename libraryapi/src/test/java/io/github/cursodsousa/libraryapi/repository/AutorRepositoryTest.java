@@ -7,6 +7,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
 import java.time.LocalDate;
+import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -41,5 +42,29 @@ public class AutorRepositoryTest {
             reposiroty.save(autorEncontrado);
         }
 
+    }
+
+    @Test
+    public void listarTest() {
+        List<Autor> lista = reposiroty.findAll();
+        lista.forEach(System.out::println);
+    }
+
+    @Test
+    public void countTest() {
+        System.out.println("Contagem de autores: " + reposiroty.count());
+    }
+
+    @Test
+    public void deletePorIdTest() {
+        UUID id = UUID.fromString("90427eaa-1e28-4ddc-8410-82d276eb0468");
+        reposiroty.deleteById(id);
+    }
+
+    @Test
+    public void deleteTest() {
+        UUID id = UUID.fromString("2629f25f-93ed-40ec-abd0-1b1c85ec2631");
+        var oliver = reposiroty.findById(id).get();
+        reposiroty.delete(oliver);
     }
 }
