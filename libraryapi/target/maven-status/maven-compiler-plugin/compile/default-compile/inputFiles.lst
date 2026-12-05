@@ -1,4 +1,7 @@
 /home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/Application.java
+/home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/AutorReposiroty.java
+/home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/LivroRepository.java
 /home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/config/DatabaseConfiguration.java
 /home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/model/Autor.java
+/home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/model/GeneroLivro.java
 /home/glaucio/Projetos/udemy/Dougllas Sousa/Spring_Boot_Expert-JPA_REST_JWT_OAuth2_com_Docker_AWS/curso-spring-boot-especialista/libraryapi/src/main/java/io/github/cursodsousa/libraryapi/model/Livro.java
