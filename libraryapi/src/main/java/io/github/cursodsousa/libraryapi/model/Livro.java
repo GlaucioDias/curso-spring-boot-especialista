@@ -25,7 +25,7 @@ public class Livro {
     private String titulo;
 
     @Column(name = "data_publicacao")
-    private LocalDate dataNascimento;
+    private LocalDate dataPublicacao;
 
     @Enumerated(EnumType.STRING)
     @Column(name = "genero", length = 30, nullable = false)
