@@ -57,7 +57,32 @@ class LivroRepositoryTest {
         autor.setDataNascimento(LocalDate.of(1951, 1, 31));
 
         livro.setAutor(autor);
-        
+
         repository.save(livro);
+    }
+
+    @Test
+    void atualizarAutorDoLivro() {
+        UUID id = UUID.fromString("0a848f93-c5bf-4841-93da-faf10538be71");
+        var livroParaAtualizar = repository.findById(id).orElse(null);
+
+        UUID idAutor = UUID.fromString("6c86d7ed-30bf-483a-981f-abef6be7c093");
+        Autor autor = autorReposiroty.findById(idAutor).orElse(null);
+
+        livroParaAtualizar.setAutor(autor);
+
+        repository.save(livroParaAtualizar);
+    }
+
+    @Test
+    void deletar() {
+        UUID id = UUID.fromString("0a848f93-c5bf-4841-93da-faf10538be71");
+        repository.deleteById(id);
+    }
+
+    @Test
+    void deletarCascade() {
+        UUID id = UUID.fromString("03a1dd58-129c-4e6c-9174-2ef3b82d13f4");
+        repository.deleteById(id);
     }
 }
