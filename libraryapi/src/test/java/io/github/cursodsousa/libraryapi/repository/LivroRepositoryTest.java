@@ -8,9 +8,11 @@ import io.github.cursodsousa.libraryapi.model.Livro;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.Optional;
 import java.util.UUID;
 
 @SpringBootTest
@@ -48,11 +50,11 @@ class LivroRepositoryTest {
         livro.setIsbn("90887-84874");
         livro.setPreco(BigDecimal.valueOf(100));
         livro.setGenero(GeneroLivro.FICCAO);
-        livro.setTitulo("UFO");
+        livro.setTitulo("Submundo Hacker");
         livro.setDataPublicacao(LocalDate.of(1980, 1, 2));
 
         Autor autor = new Autor();
-        autor.setName("João");
+        autor.setName("Oliver Green");
         autor.setNacionalidade("Brasileira");
         autor.setDataNascimento(LocalDate.of(1951, 1, 31));
 
@@ -84,5 +86,16 @@ class LivroRepositoryTest {
     void deletarCascade() {
         UUID id = UUID.fromString("03a1dd58-129c-4e6c-9174-2ef3b82d13f4");
         repository.deleteById(id);
+    }
+
+    @Test
+    @Transactional // utilizado no LASY para trazer
+    void buscarLivroTest() {
+        UUID id = UUID.fromString("e9000fb0-f516-44ac-b432-8d258037a569");
+        Livro livro = repository.findById(id).orElse(null);
+        System.out.println("Livro: ");
+        System.out.println(livro.getTitulo());
+        System.out.println("Autor: ");
+        System.out.println(livro.getAutor().getName());
     }
 }
